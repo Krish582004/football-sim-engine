@@ -1,0 +1,27 @@
+{
+  "bundle": "vectorpitch_2027_core",
+  "compression": "zlib-level-9",
+  "entries": [
+    {
+      "path": "core-sim/ifab_rules_2026_27.py",
+      "offset": 0,
+      "compressed_bytes": 4279,
+      "raw_bytes": 15330,
+      "ratio_pct": 27.9
+    },
+    {
+      "path": "core-sim-cpp/include/vectorpitch_core.hpp",
+      "offset": 4279,
+      "compressed_bytes": 1251,
+      "raw_bytes": 3361,
+      "ratio_pct": 37.2
+    },
+    {
+      "path": "client-visualizer/index.html",
+      "offset": 5530,
+      "compressed_bytes": 91530,
+      "raw_bytes": 412596,
+      "ratio_pct": 22.2
+    }
+  ]
+}

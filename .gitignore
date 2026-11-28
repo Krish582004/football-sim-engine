@@ -1,0 +1,11 @@
+﻿__pycache__/
+*.pyc
+.venv/
+venv/
+match-microservice/.tts_cache/
+client-visualizer/models/originals_backup/
+.DS_Store
+Thumbs.db
+client-visualizer/models/originals_backup/stadiums/anfield.glb
+client-visualizer/models/originals_backup/stadiums/metropolitano.glb
+client-visualizer/models/stadiums/metropolitano.glb
